@@ -1,0 +1,593 @@
+/* Basic styling */
+body {
+    font-family: Courier, monospace;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f8ff;
+}
+
+/* Navigation */
+nav {
+    background-color: #81589e;
+    padding: 15px;
+    color: white;
+}
+
+nav h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+.menu-toggle {
+    display: none;
+    background-color: white;
+    color: #81589e;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+}
+
+.nav-links li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Container */
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Pages */
+.page {
+    display: none;
+    background-color: white;
+    padding: 30px;
+    border: 2px solid #81589e;
+    border-radius: 5px;
+}
+
+.page.active {
+    display: block;
+}
+
+h2 {
+    color: #9471ad;
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Form */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight:/* Basic styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f8ff;
+}
+
+/* Navigation */
+nav {
+    background-color: #9471ad;
+    padding: 15px;
+    color: white;
+}
+
+nav h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.menu-toggle {
+    display: none;
+    background-color: white;
+    color: #9471ad;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+}
+
+.nav-links li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Container */
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Pages */
+.page {
+    display: none;
+    background-color: white;
+    padding: 30px;
+    border: 2px solid #9471ad;
+    border-radius: 5px;
+}
+
+.page.active {
+    display: block;
+}
+
+h2 {
+    color: #9471ad;
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* Form */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+input[type="date"],
+input[type="time"],
+textarea,
+select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+/* Mood buttons */
+.mood-buttons {
+    display: block;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.mood-btn {
+    display: inline-block;
+    width: 110px;
+    height: auto;
+    padding: 8px;
+    margin: 5px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    text-align: center;
+    cursor: pointer;
+    background-color: #fff;
+    vertical-align: top;
+}
+
+.mood-btn:hover {
+    background-color: #f0f0f0;
+}
+
+.mood-btn.selected {
+    border-color: #9471ad;
+    background-color: #e3f2fd;
+}
+
+.mood-btn img {
+    width: 90px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.mood-emoji {
+    font-size: 40px;
+}
+
+.mood-name {
+    display: block;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* Error messages */
+.error {
+    color: red;
+    font-size: 12px;
+    display: none;
+    margin-top: 5px;
+}
+
+.error.show {
+    display: block;
+}
+
+/* Buttons */
+.btn {
+    background-color: #9471ad;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+}
+
+.btn:hover {
+    background-color: #7a5d91;
+}
+
+/* Filter */
+.filter-box {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.filter-row {
+    margin-bottom: 10px;
+}
+
+.filter-btn {
+    background-color: #666;
+    color: white;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.filter-btn:hover {
+    background-color: #555;
+}
+
+/* Mood entries */
+.entry {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.entry-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.entry-mood {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.entry-date {
+    color: #555;
+    font-size: 14px;
+}
+
+.entry-notes {
+    color: #333;
+    margin: 10px 0;
+}
+
+.delete-btn {
+    background-color: #e74c3c;
+    color: white;
+    padding: 5px 15px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.delete-btn:hover {
+    background-color: #c0392b;
+}
+
+.no-entries {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .menu-toggle {
+        display: block;
+        float: right;
+        margin-top: -35px;
+    }
+
+    .nav-links {
+        display: none;
+        margin-top: 20px;
+    }
+
+    .nav-links.show {
+        display: block;
+    }
+
+    .nav-links li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .mood-btn {
+        width: 90px;
+    }
+
+    .mood-btn img {
+        width: 70px;
+    }
+
+    .entry-header {
+        flex-direction: column;
+    }
+} bold;
+    color: #333;
+}
+
+input[type="date"],
+input[type="time"],
+textarea,
+select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+/* Mood buttons */
+.mood-buttons {
+    display: block;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.mood-btn {
+    display: inline-block;
+    width: 110px;
+    height: auto;
+    padding: 8px;
+    margin: 5px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    text-align: center;
+    cursor: pointer;
+    background-color: #fff;
+    vertical-align: top;
+}
+
+.mood-btn:hover {
+    background-color: #f0f0f0;
+}
+
+.mood-btn.selected {
+    border-color: #9471ad;
+    background-color: #e3f2fd;
+}
+
+.mood-btn img {
+    width: 90px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.mood-emoji {
+    font-size: 40px;
+}
+
+.mood-name {
+    display: block;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* Error messages */
+.error {
+    color: red;
+    font-size: 12px;
+    display: none;
+    margin-top: 5px;
+}
+
+.error.show {
+    display: block;
+}
+
+/* Buttons */
+.btn {
+    background-color: #432757;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+}
+
+.btn:hover {
+    background-color: #7a5d91;
+}
+
+/* Filter */
+.filter-box {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.filter-row {
+    margin-bottom: 10px;
+}
+
+.filter-btn {
+    background-color: #666;
+    color: white;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.filter-btn:hover {
+    background-color: #555;
+}
+
+/* Mood entries */
+.entry {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.entry-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.entry-mood {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.entry-date {
+    color: #666;
+    font-size: 14px;
+}
+
+.entry-notes {
+    color: #333;
+    margin: 10px 0;
+}
+
+.delete-btn {
+    background-color: #e74c3c;
+    color: white;
+    padding: 5px 15px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.delete-btn:hover {
+    background-color: #c0392b;
+}
+
+.no-entries {
+    text-align: center;
+    padding: 40px;
+    color: #999;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .menu-toggle {
+        display: block;
+        float: right;
+        margin-top: -35px;
+    }
+
+    .nav-links {
+        display: none;
+        margin-top: 20px;
+    }
+
+    .nav-links.show {
+        display: block;
+    }
+
+    .nav-links li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .mood-btn {
+        width: 90px;
+    }
+
+    .mood-btn img {
+        width: 70px;
+    }
+
+    .entry-header {
+        flex-direction: column;
+    }
+}
